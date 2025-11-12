@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Component_1
+  title: sda
+  description: sad
+  tags:
+    - aeris
+spec:
+  owner: default/admins
+  lifecycle: development
+  type: module
+  providesApis: []
+  consumesApis: []
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
