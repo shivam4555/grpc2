@@ -1,0 +1,114 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sad
+  title: dsa
+  description: dsa
+  tags:
+    - aeris
+spec:
+  owner: default/testnotificationsemail
+  lifecycle: production
+  type: plugin
+  providesApis: []
+  consumesApis: []
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Component_2
+  title: dsa
+  description: sd
+  tags:
+    - hybrid-architecture
+spec:
+  owner: default/testnotificationsemail
+  lifecycle: production
+  type: service
+  providesApis: []
+  consumesApis: []
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: System_1saasf
+  title: asd
+  description: sad
+  tags:
+    - hybrid-architecture
+spec:
+  owner: default/testnotificationsemail
+  lifecycle: testing
+  type: other
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: Resource_1
+  title: asd
+  description: asd
+  tags:
+    - hybrid-architecture
+spec:
+  owner: default/testnotificationsemail
+  lifecycle: production
+  type: database
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Component_3
+  title: sad
+  description: asd
+  tags:
+    - hybrid-architecture
+spec:
+  owner: default/test-group-sandy1
+  lifecycle: deprecated
+  type: documentation
+  providesApis: []
+  consumesApis: []
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: System_2sa
+  title: asd
+  description: sad
+  tags:
+    - hybrid-architecture
+spec:
+  owner: default/testnotificationsemail
+  lifecycle: experimental
+  type: service
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
