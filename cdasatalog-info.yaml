@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Component_1
+  title: asd
+  description: asd
+  tags:
+    - aeris
+spec:
+  owner: default/test-group-sandy1
+  lifecycle: deprecated
+  type: module
+  providesApis: []
+  consumesApis: []
+  dependsOn: []
+  dependencyOf: []
+  fullAccess: []
+  limitedAccess: []
+  blockedAccess: []
